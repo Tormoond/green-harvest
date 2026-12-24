@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>
+      Green Harvest — Organic vegetable baskets delivered to your door
+    </title>
+    <meta
+      name="description"
+      content="Hand-picked organic vegetables from local farms, packed into fresh harvest baskets and delivered straight to your doorstep. Up to 40% off this season."
+    />
+    <meta name="theme-color" content="#28331a" />
+    <meta
+      property="og:title"
+      content="Green Harvest — Organic vegetable baskets"
+    />
+    <meta
+      property="og:description"
+      content="Hand-picked organic vegetables from local farms, delivered to your door."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./og-image.webp" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+    <link
+      rel="preload"
+      as="image"
+      href="/green-harvest/assets/hero-basket@1x-c52cb2fa.webp"
+      fetchpriority="high"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/2.0.0/modern-normalize.min.css"
+    />
+    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "GroceryStore",
+        "name": "Green Harvest",
+        "telephone": "+1-801-555-0142",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1678 S. Pioneer Road",
+          "addressLocality": "Salt Lake City",
+          "addressRegion": "UT",
+          "postalCode": "84104",
+          "addressCountry": "US"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/green-harvest/commonHelpers.js"></script>
+    <link rel="stylesheet" href="/green-harvest/assets/index-932a3d96.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header js-header">
+  <div class="container header-container">
+    <a href="#hero" class="logo" aria-label="Green Harvest — home">
+      <svg class="logo-icon" aria-hidden="true">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-logo"></use>
+      </svg>
+      <span>Green <i>Harvest</i></span>
+    </a>
+
+    <nav class="header-nav" aria-label="Main">
+      <a class="header-link" href="#how">How it works</a>
+      <a class="header-link" href="#products">Vegetables</a>
+      <a class="header-link" href="#reviews">Reviews</a>
+      <a class="header-link" href="#order">Order</a>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        class="header-basket js-cart-open"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="cart"
+      >
+        <span class="header-basket-text">Basket</span>
+        <b class="header-basket-count js-basket-count" aria-live="polite">0</b>
+        <span class="visually-hidden"> items</span>
+      </button>
+      <button
+        class="header-burger js-burger"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="header-burger-icon"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+    <nav class="mobile-menu js-mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a class="mobile-menu-link" href="#how"><em>01</em>How it works</a>
+  <a class="mobile-menu-link" href="#products"><em>02</em>Vegetables</a>
+  <a class="mobile-menu-link" href="#reviews"><em>03</em>Reviews</a>
+  <a class="mobile-menu-link" href="#order"><em>04</em>Order</a>
+</nav>
+
+
+    <main id="main">
+      <section
+  class="section hero-section js-hero"
+  id="hero"
+  aria-labelledby="hero-title"
+>
+  <div class="container hero-container">
+    <div class="hero-content">
+      <p class="kicker hero-kicker appear" style="--d: 0">
+        Fresh harvest box · Local farms
+      </p>
+      <h1 class="hero-title appear" id="hero-title" style="--d: 1">
+        Organic vegetables for <em>your table, today.</em>
+      </h1>
+      <p class="lead hero-lead appear" style="--d: 2">
+        Our expertly curated baskets are filled with the freshest,
+        highest-quality vegetables available — hand-picked from local farms and
+        delivered straight to your door.
+      </p>
+      <div class="hero-actions appear" style="--d: 3">
+        <a href="#products" class="btn">
+          Shop vegetables
+          <svg class="btn-icon" aria-hidden="true">
+            <use href="/green-harvest/assets/icons-3337359f.svg#icon-arrow-right"></use>
+          </svg>
+        </a>
+        <a href="#how" class="btn btn-ghost">How it works</a>
+      </div>
+      <ul class="hero-list appear" style="--d: 4">
+        <li class="hero-item">Hand-picked</li>
+        <li class="hero-item">Locally grown</li>
+        <li class="hero-item">Delivered to your door</li>
+      </ul>
+    </div>
+
+    <div class="hero-art appear" style="--d: 2">
+      <div class="hero-arch">
+        <img
+          class="hero-image"
+          src="/green-harvest/assets/hero-basket@1x-c52cb2fa.webp"
+          alt="Wooden basket filled with eggs, peppers, beetroot, mushrooms, radishes and greens"
+          width="640"
+          height="796"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+      <div class="hero-badge" aria-hidden="true">
+        <!-- Текст по колу: залежить від шрифту сторінки, тому не в спрайті -->
+        <svg class="hero-badge-ring" viewBox="0 0 100 100">
+          <defs>
+            <path
+              id="hero-badge-path"
+              d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"
+            />
+          </defs>
+          <text class="hero-badge-text">
+            <textPath href="#hero-badge-path">
+              FRESH · LOCAL · ORGANIC · SEASONAL ·
+            </textPath>
+          </text>
+        </svg>
+        <strong class="hero-badge-value">−40%<small>THIS SEASON</small></strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <div class="discount-section" role="region" aria-label="Promotion">
+  <p class="visually-hidden">
+    Discount up to 40%! Taste the vitamins and keep your health.
+  </p>
+  <!-- Текст повторено двічі, щоб стрічка прокручувалася без шва -->
+  <div class="discount-track" aria-hidden="true">
+    <span class="discount-text">
+      Discount up to 40%
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+      <em>Taste the vitamins</em>
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+      Keep your health
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+    </span>
+    <span class="discount-text">
+      Discount up to 40%
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+      <em>Taste the vitamins</em>
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+      Keep your health
+      <svg class="discount-icon">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-star"></use>
+      </svg>
+    </span>
+  </div>
+</div>
+
+      <section class="section how-section" id="how" aria-labelledby="how-title">
+  <div class="container how-container">
+    <figure class="how-photo reveal">
+      <div class="how-frame">
+        <img
+          class="how-image"
+          src="/green-harvest/assets/how-kitchen@1x-0802fd5f.webp"
+          alt="Smiling woman slicing fresh fruit in a bright kitchen"
+          width="440"
+          height="560"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <figcaption class="how-stamp">
+        <b>3 steps</b>from our fields to your kitchen counter.
+      </figcaption>
+    </figure>
+
+    <div class="how-content">
+      <p class="kicker how-kicker reveal">01 — How it works</p>
+      <h2 class="how-title reveal" id="how-title">
+        Order your basket in <em>three easy steps</em>
+      </h2>
+      <p class="lead how-lead reveal">
+        Every basket is assembled with care and delivered straight to your
+        doorstep, so you can enjoy truly fresh vegetables without ever leaving
+        home.
+      </p>
+      <ol class="how-list">
+        <li class="how-item reveal">
+          <div>
+            <h3 class="how-item-title">Pick your vegetables</h3>
+            <p class="how-item-text">
+              Browse the harvest below and tap <b>Add</b> on everything you’d
+              like — adjust the kilos as you go.
+            </p>
+          </div>
+        </li>
+        <li class="how-item reveal" style="--d: 1">
+          <div>
+            <h3 class="how-item-title">Open your basket</h3>
+            <p class="how-item-text">
+              Review your selection in the <b>basket</b>, then fill out the
+              short order form.
+            </p>
+          </div>
+        </li>
+        <li class="how-item reveal" style="--d: 2">
+          <div>
+            <h3 class="how-item-title">Sit back and relax</h3>
+            <p class="how-item-text">
+              We confirm by email and deliver your
+              <b>fresh vegetable basket</b> to your door.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+      <section
+  class="section products-section"
+  id="products"
+  aria-labelledby="products-title"
+>
+  <div class="container">
+    <div class="products-head">
+      <div>
+        <p class="kicker products-kicker reveal">02 — This week’s harvest</p>
+        <h2 class="products-title reveal" id="products-title">
+          Organic <em>vegetables</em>
+        </h2>
+      </div>
+      <p class="lead reveal">
+        Hand-picked from local farms and delivered straight to your door — the
+        freshest, most nutritious produce possible.
+      </p>
+    </div>
+
+    <div class="products-list js-products-list">
+      <article
+        class="products-item js-product reveal"
+        data-id="eggplant"
+        data-name="Eggplant"
+        data-price="60"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 01</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-eggplant@1x-fb41ff9d.webp"
+            alt="Three glossy purple eggplants"
+            width="280"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Eggplant</h3>
+            <p class="products-price"><b>$60</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add eggplant to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Eggplant quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+      <article
+        class="products-item js-product reveal"
+        style="--d: 1"
+        data-id="leek"
+        data-name="Leek"
+        data-price="50"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 02</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-leek@1x-f7452c20.webp"
+            alt="Fresh leek with green leaves"
+            width="280"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Leek</h3>
+            <p class="products-price"><b>$50</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add leek to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Leek quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+      <article
+        class="products-item js-product reveal"
+        style="--d: 2"
+        data-id="mushrooms"
+        data-name="Mushrooms"
+        data-price="40"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 03</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-mushrooms@1x-cf36bc63.webp"
+            alt="Pile of white button mushrooms"
+            width="280"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Mushrooms</h3>
+            <p class="products-price"><b>$40</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add mushrooms to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Mushrooms quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+      <article
+        class="products-item js-product reveal"
+        data-id="corn"
+        data-name="Corn"
+        data-price="60"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 04</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-corn@1x-794dcb34.webp"
+            alt="Two ears of sweet corn in their husks"
+            width="280"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Corn</h3>
+            <p class="products-price"><b>$60</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add corn to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Corn quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+      <article
+        class="products-item js-product reveal"
+        style="--d: 1"
+        data-id="sweet-potatoes"
+        data-name="Sweet potatoes"
+        data-price="50"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 05</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-sweet-potatoes@1x-f66b28ce.webp"
+            alt="Whole and sliced sweet potato"
+            width="282"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Sweet potatoes</h3>
+            <p class="products-price"><b>$50</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add sweet potatoes to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Sweet potatoes quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+      <article
+        class="products-item js-product reveal"
+        style="--d: 2"
+        data-id="carrot"
+        data-name="Carrot"
+        data-price="40"
+      >
+        <div class="products-photo">
+          <span class="products-number">No. 06</span>
+          <img
+            class="products-image js-product-image"
+            src="/green-harvest/assets/products-carrot@1x-5e6a39f6.webp"
+            alt="Bunch of carrots with green tops"
+            width="280"
+            height="244"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="products-info">
+          <div>
+            <h3 class="products-name">Carrot</h3>
+            <p class="products-price"><b>$40</b>/ kg</p>
+          </div>
+          <button
+            class="products-add js-product-add"
+            type="button"
+            aria-label="Add carrot to basket"
+          >
+            <svg class="products-add-icon" aria-hidden="true">
+              <use href="/green-harvest/assets/icons-3337359f.svg#icon-plus"></use>
+            </svg>
+            Add
+          </button>
+          <div
+            class="quantity products-quantity"
+            role="group"
+            aria-label="Carrot quantity"
+          >
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="-1"
+              aria-label="Remove 1 kg"
+            >
+              −
+            </button>
+            <output class="quantity-value js-product-quantity">1 kg</output>
+            <button
+              class="quantity-button"
+              type="button"
+              data-step="1"
+              aria-label="Add 1 kg"
+            >
+              +
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <section
+  class="section reviews-section"
+  id="reviews"
+  aria-labelledby="reviews-title"
+>
+  <div class="container">
+    <div class="reviews-head">
+      <div>
+        <p class="kicker reviews-kicker reveal">03 — Kind words</p>
+        <h2 class="reviews-title reveal" id="reviews-title">
+          Reviews from <em>our customers</em>
+        </h2>
+      </div>
+      <p class="lead reveal">
+        Impressions and opinions on the quality of our service and the freshness
+        of our produce.
+      </p>
+    </div>
+
+    <div
+      class="reviews-list js-reviews-list"
+      tabindex="0"
+      aria-label="Customer reviews"
+    >
+      <article class="reviews-item reveal">
+        <blockquote class="reviews-text">
+          These vegetables are my secret to delicious and healthy meals. The
+          quality is always at the highest level, the aroma and taste are
+          enchanting. I recommend them to every fan of real food!
+        </blockquote>
+        <div class="reviews-author">
+          <img
+            class="reviews-avatar"
+            src="data:image/webp;base64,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"
+            alt=""
+            width="52"
+            height="52"
+            loading="lazy"
+          />
+          <div>
+            <b class="reviews-name">John Wax</b>
+            <span class="reviews-stars" aria-label="5 out of 5 stars"
+              >★★★★★</span
+            >
+          </div>
+        </div>
+      </article>
+      <article class="reviews-item reveal" style="--d: 1">
+        <blockquote class="reviews-text">
+          I love how fast and fresh the vegetables are delivered. Salads always
+          turn out so appetizing, and soups are real masterpieces. The quality
+          is impeccable!
+        </blockquote>
+        <div class="reviews-author">
+          <img
+            class="reviews-avatar"
+            src="data:image/webp;base64,UklGRtQDAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSBEBAAABgFVbb5XpkxAJkVIJlVAJdUAdgANwMDjgd8A4CA4qIQ/c2mQurxExAWgb8ryLqqpsXznAKMWt6sv6lQzQULWpzNyHhqrtB+4QRbtKakWjdh+pCe9qULgBi5oUfsWiRoVfsKhZ4UckaninJ6OaHh8kNR5vWKwJXQ1qvlyw2q90WhxoOYmHSkBSlxFYfWxA9VER1GnIXvLqZd687IcX0X/v4UV2L5/Fy5q95OAloPqowOZjBaKPBFD1IABQPMwnqg74hGKv4JLEmvAVorWE+8nWhIe0WxJ6AhY7wnjOYkUYb1lsCOM9i4Wd0ZKmfhOhcZI+EtGeS4daCF15kTa1EPqntb6pn0gwGvL6OU7H95ID2gIAVlA4IJwCAACwDACdASo4ADgAPm0ukEWkIqGWDAeYQAbEsYBl87++dUWz2jZnavB3N0JGhGVtgf8hsSoDwpAQeSNPKC9Hc6o0VoNZluE3+61KmebFyAAvDRFuU88OW7J4QCAqF5jj2e2HtP/olQNjvHM4Idi4AAD+/3yB/+xEj/89IT71x1vGBfctelAziaWDgMW3ayv6ce56cQeG+RJg9gcBaV00M7bzoeHr3/qPpkqZvLwaUdZ8XySyCt8JMbadhzT4v++JBp1CdWoh3BD52Dq2OPd2HfA0Pgy81wBw+FxWWZuEVX8SYGUuAETzY61q3hbTQSTABhRb7xz2MD///YAeHULGtMHa1DqxfKqc6LueDYZ6CPkyZKSr2c+n5n6WMqglr43/NkFZnWnbE1n5sSINpgrq+3CPOWT43Q+be+Y0R+eBKGEu9EYr6tBp195LqqOqsbv6DfBH2GwwykG1qbGjrBpWj90DcqBMrNTrQPf425RXSqO4igDNcc3M6dZN7kePhasF3NPVFpC7KLsmRYIbcfTEkqdRJ4hy9+EP5r4p2S+e8p+pHiv/MwvjD5IyvOd1ngaznzGXIEp9o3dHW1e2GrN3iFDT1uezXl8IdoRl5yHy0jAHUXIfxfw1y5jYPtVzD7Wx7iGFNEiVcIP0eodgQLhYkN9+z3LjeL16O8M3Ho02xjspwBHVgX3ddYGC0YgwpbtnJtpFvl+Qd0wRSfx4lhTLMHsPzQOQjG12xj8Hy3SHE1953HgPEkTdEtfgAPJPjnwy/fMQx2u3jHFFe6zlcTtywkZ4JX6rGhgmlRAYh/nj/1RRIWPoFSFU6SnhGgak5BmtvnogbZ0CT7tMfeg4knYq9xWZpQtTHfyj9aNbKc93IQspnBCsJVx7OrXsoAAAAA=="
+            alt=""
+            width="52"
+            height="52"
+            loading="lazy"
+          />
+          <div>
+            <b class="reviews-name">Victoria Romashenko</b>
+            <span class="reviews-stars" aria-label="5 out of 5 stars"
+              >★★★★★</span
+            >
+          </div>
+        </div>
+      </article>
+      <article class="reviews-item reveal" style="--d: 2">
+        <blockquote class="reviews-text">
+          Recently tried your fresh tomatoes and peppers — amazing! The taste is
+          authentic, as if straight from the garden to my table. You’re now my
+          main vegetable supplier.
+        </blockquote>
+        <div class="reviews-author">
+          <img
+            class="reviews-avatar"
+            src="data:image/webp;base64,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"
+            alt=""
+            width="52"
+            height="52"
+            loading="lazy"
+          />
+          <div>
+            <b class="reviews-name">Ihor Trachuk</b>
+            <span class="reviews-stars" aria-label="5 out of 5 stars"
+              >★★★★★</span
+            >
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="reviews-nav">
+      <button
+        class="reviews-arrow js-reviews-prev"
+        type="button"
+        aria-label="Previous review"
+      >
+        ←
+      </button>
+      <div class="reviews-dots js-reviews-dots"></div>
+      <button
+        class="reviews-arrow js-reviews-next"
+        type="button"
+        aria-label="Next review"
+      >
+        →
+      </button>
+    </div>
+  </div>
+</section>
+
+      <section class="section order-section" id="order" aria-labelledby="order-title">
+  <div class="container">
+    <p class="kicker order-kicker reveal">04 — Order</p>
+    <h2 class="order-title reveal" id="order-title">
+      The Fresh Harvest box <em>has you covered</em>
+    </h2>
+    <p class="lead order-lead reveal">
+      Packed with delicious, nutritious vegetables — perfect for eating
+      healthier and supporting local farmers. Order today and enjoy the best
+      that nature has to offer.
+    </p>
+
+    <div class="order-wrapper">
+      <aside class="order-side reveal">
+        <div class="order-frame">
+          <img
+            class="order-image"
+            src="/green-harvest/assets/order-smoothie@1x-3b7413d0.webp"
+            alt="Woman squeezing lemon into a blender bottle of fresh produce"
+            width="428"
+            height="352"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div>
+          <p class="order-social-title">Follow the harvest</p>
+          <div class="order-social">
+            <a class="order-social-link" href="#" rel="noopener">Instagram</a>
+            <a class="order-social-link" href="#" rel="noopener">Facebook</a>
+            <a class="order-social-link" href="#" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </aside>
+
+      <form class="order-form js-order-form reveal" style="--d: 1" novalidate>
+        <h3 class="order-form-title">Ordering is <em>quick and easy.</em></h3>
+        <p class="order-form-text">
+          Fill out the form and we’ll contact you to confirm delivery.
+        </p>
+
+        <div class="order-summary js-order-summary" aria-live="polite"></div>
+
+        <div class="order-row">
+          <div class="order-field js-order-field">
+            <label class="order-label" for="order-name">Full name</label>
+            <input
+              class="order-input"
+              id="order-name"
+              name="name"
+              autocomplete="name"
+              aria-describedby="order-name-error"
+              required
+            />
+            <span
+              class="order-error js-order-error"
+              id="order-name-error"
+            ></span>
+          </div>
+          <div class="order-field js-order-field">
+            <label class="order-label" for="order-email">Email</label>
+            <input
+              class="order-input"
+              id="order-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              inputmode="email"
+              aria-describedby="order-email-error"
+              required
+            />
+            <span
+              class="order-error js-order-error"
+              id="order-email-error"
+            ></span>
+          </div>
+        </div>
+        <div class="order-field">
+          <label class="order-label" for="order-phone">
+            Phone <span class="order-label-note">(optional)</span>
+          </label>
+          <input
+            class="order-input"
+            id="order-phone"
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            inputmode="tel"
+          />
+        </div>
+        <div class="order-field">
+          <label class="order-label" for="order-comment">Comment</label>
+          <textarea
+            class="order-input order-textarea"
+            id="order-comment"
+            name="comment"
+            placeholder="Delivery time, address notes, anything else…"
+          ></textarea>
+        </div>
+
+        <button class="btn btn-plum order-submit" type="submit">
+          Send order
+          <svg class="btn-icon" aria-hidden="true">
+            <use href="/green-harvest/assets/icons-3337359f.svg#icon-arrow-right"></use>
+          </svg>
+        </button>
+
+        <div class="order-done" role="status">
+          <svg class="order-done-icon" aria-hidden="true">
+            <use href="/green-harvest/assets/icons-3337359f.svg#icon-check"></use>
+          </svg>
+          <h3 class="order-form-title">
+            Thank you, <em class="js-order-customer">friend</em>!
+          </h3>
+          <p class="order-done-text">
+            We’ve received your order and will contact you soon.
+          </p>
+          <button
+            class="btn btn-ghost order-again js-order-again"
+            type="button"
+          >
+            Start a new basket
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-about">
+        <a href="#hero" class="logo" aria-label="Green Harvest — back to top">
+          <svg class="logo-icon" aria-hidden="true">
+            <use href="/green-harvest/assets/icons-3337359f.svg#icon-logo"></use>
+          </svg>
+          <span>Green <i>Harvest</i></span>
+        </a>
+        <p class="footer-text">
+          Whether you’re looking for a healthy weeknight dinner or a thoughtful
+          gift, our vegetable baskets are the perfect choice.
+        </p>
+      </div>
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <nav class="footer-nav" aria-label="Footer">
+          <a class="footer-link" href="#how">How it works</a>
+          <a class="footer-link" href="#products">Vegetables</a>
+          <a class="footer-link" href="#reviews">Reviews</a>
+          <a class="footer-link" href="#order">Order</a>
+        </nav>
+      </div>
+      <div>
+        <h4 class="footer-title">Visit &amp; call</h4>
+        <address class="footer-address">
+          <a class="footer-link" href="tel:+18015550142">+1 (801) 555-0142</a
+          ><br />1678 S. Pioneer Road<br />Salt Lake City, UT 84104
+        </address>
+      </div>
+    </div>
+
+    <p class="footer-wordmark" aria-hidden="true">Green <em>Harvest</em></p>
+
+    <div class="footer-legal">
+      <span>
+        <a class="footer-legal-link" href="#">Privacy Policy</a> ·
+        <a class="footer-legal-link" href="#">Cookie settings</a>
+      </span>
+      <span>© <span class="js-current-year">2026</span> Green Harvest</span>
+    </div>
+  </div>
+</footer>
+
+    <div class="cart-backdrop js-cart-backdrop"></div>
+
+<aside
+  class="cart js-cart"
+  id="cart"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="cart-title"
+  tabindex="-1"
+>
+  <div class="cart-head">
+    <h2 class="cart-title" id="cart-title">Your <em>basket</em></h2>
+    <button
+      class="cart-close js-cart-close"
+      type="button"
+      aria-label="Close basket"
+    >
+      ✕
+    </button>
+  </div>
+  <ul class="cart-list js-cart-list"></ul>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <span class="cart-total-value js-cart-total">$0</span>
+    </div>
+    <a href="#order" class="btn btn-plum cart-checkout js-cart-close">
+      Go to checkout
+      <svg class="btn-icon" aria-hidden="true">
+        <use href="/green-harvest/assets/icons-3337359f.svg#icon-arrow-right"></use>
+      </svg>
+    </a>
+  </div>
+</aside>
+
+    <div class="toast js-toast" role="status" aria-live="polite"></div>
+
+
+    
+  </body>
+</html>
