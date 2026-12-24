@@ -1,0 +1,6 @@
+/* Поля змінюються плавно через --pad, тому брейкпоінти не потрібні */
+.container {
+  width: min(1320px, 100%);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}

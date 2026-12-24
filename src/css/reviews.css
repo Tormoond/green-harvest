@@ -1,0 +1,141 @@
+.reviews-kicker,
+.reviews-title em {
+  color: var(--olive);
+}
+
+.reviews-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(36px, 5vw, 60px);
+}
+
+/* До 1280px — горизонтальна карусель на всю ширину екрана */
+.reviews-list {
+  display: flex;
+  gap: clamp(14px, 1.8vw, 24px);
+  margin: 0 calc(var(--pad) * -1);
+  padding: 0 var(--pad);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--pad);
+  scrollbar-width: none;
+}
+
+.reviews-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Подвійний селектор: transition має бути сильнішим за .reveal */
+.reviews-list .reviews-item {
+  position: relative;
+  display: flex;
+  flex: 0 0 min(78%, 440px);
+  flex-direction: column;
+  gap: 28px;
+  padding: clamp(24px, 2.6vw, 36px);
+  border: 1px solid var(--ink-12);
+  border-radius: var(--radius);
+  background: var(--white-60);
+  scroll-snap-align: start;
+  transition: background 0.4s, border-color 0.4s;
+}
+
+.reviews-list .reviews-item:hover {
+  border-color: transparent;
+  background: var(--white);
+}
+
+.reviews-item::before {
+  content: '\201C';
+  height: 40px;
+  font-family: var(--serif);
+  font-size: 110px;
+  font-style: italic;
+  line-height: 0.6;
+  color: var(--plum-2);
+}
+
+.reviews-text {
+  flex: 1;
+  font-family: var(--serif);
+  font-size: clamp(19px, 1.6vw, 22px);
+  font-variation-settings: 'SOFT' 80, 'opsz' 24;
+  line-height: 1.4;
+}
+
+.reviews-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--ink-10);
+}
+
+.reviews-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--paper-2);
+}
+
+.reviews-name {
+  display: block;
+  font-weight: 600;
+}
+
+.reviews-stars {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: var(--yolk);
+}
+
+.reviews-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.reviews-arrow {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--ink-20);
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.reviews-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.reviews-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 99px;
+  background: var(--ink-20);
+  transition: width 0.3s, background 0.3s;
+}
+
+.reviews-dot.is-active {
+  width: 28px;
+  background: var(--plum-2);
+}
+
+@media (min-width: 1280px) {
+  .reviews-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0;
+    padding: 0;
+    overflow-x: visible;
+  }
+
+  .reviews-nav {
+    display: none;
+  }
+}

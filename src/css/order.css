@@ -1,0 +1,260 @@
+.order-section {
+  position: relative;
+  overflow: hidden;
+  color: var(--paper);
+  background: var(--olive);
+}
+
+.order-kicker,
+.order-title em {
+  color: var(--sage);
+}
+
+.order-lead {
+  margin-top: 24px;
+  color: var(--paper-80);
+}
+
+.order-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(32px, 5vw, 80px);
+  align-items: start;
+  margin-top: clamp(40px, 5vw, 64px);
+}
+
+/* Фото та соцмережі */
+.order-side {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  order: 2;
+}
+
+.order-frame {
+  aspect-ratio: 428 / 352;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.order-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.order-social-title {
+  margin-bottom: 12px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.order-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.order-social-link {
+  padding: 9px 16px;
+  border: 1px solid var(--paper-40);
+  border-radius: 99px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  transition: background 0.25s, color 0.25s;
+}
+
+.order-social-link:hover {
+  color: var(--forest);
+  background: var(--paper);
+}
+
+/* Форма */
+.order-form {
+  display: grid;
+  gap: 18px;
+  padding: clamp(22px, 3vw, 40px);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.order-form-title {
+  font-size: clamp(26px, 2.4vw, 34px);
+}
+
+.order-form-title em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--plum-2);
+}
+
+.order-form-text {
+  margin-top: -6px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.order-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.order-field {
+  display: grid;
+  gap: 6px;
+}
+
+.order-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.order-label-note {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.order-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid var(--ink-20);
+  border-radius: 14px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--white);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.order-input:focus {
+  outline: 0;
+  border-color: var(--olive);
+  box-shadow: 0 0 0 4px var(--olive-20);
+}
+
+.order-textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.order-error {
+  font-size: 13px;
+  color: var(--error);
+}
+
+.order-field.is-invalid .order-input {
+  border-color: var(--error);
+}
+
+.order-submit {
+  justify-content: center;
+  justify-self: stretch;
+}
+
+/* Вміст кошика у формі */
+.order-summary {
+  padding: 16px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  background: var(--paper-2);
+}
+
+.order-summary-list {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.order-summary-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.order-summary-price {
+  font-family: var(--mono);
+}
+
+.order-summary-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px dashed var(--ink-25);
+  font-weight: 600;
+}
+
+.order-summary-value {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.order-summary-empty {
+  color: var(--muted);
+}
+
+.order-summary-link {
+  font-weight: 600;
+  color: var(--plum-2);
+}
+
+/* Повідомлення після відправлення */
+.order-done {
+  display: none;
+  gap: 14px;
+  padding: 30px 10px;
+  text-align: center;
+}
+
+.order-done-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  color: var(--olive);
+}
+
+.order-done-text {
+  color: var(--muted);
+}
+
+.order-again {
+  justify-self: center;
+}
+
+.order-form.is-sent > *:not(.order-done) {
+  display: none;
+}
+
+.order-form.is-sent .order-done {
+  display: grid;
+}
+
+@media (min-width: 768px) {
+  .order-wrapper {
+    grid-template-columns: 1fr 1.05fr;
+  }
+
+  .order-side {
+    position: sticky;
+    top: 100px;
+    order: 0;
+  }
+
+  .order-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .order-submit {
+    justify-self: start;
+  }
+}

@@ -1,0 +1,61 @@
+:root {
+  /* Основні кольори */
+  --paper: #f3eee2;
+  --paper-2: #e8e0cc;
+  --ink: #1f2414;
+  --muted: #5d6152;
+  --forest: #28331a;
+  --olive: #556b2f;
+  --sage: #cfdcae;
+  --plum: #5e1f3c;
+  --plum-2: #7a2e48;
+  --rose: #ecc3d1;
+  --yolk: #e7a33e;
+  --white: #fff;
+  --error: #a3263d;
+
+  /* Фони карток товарів */
+  --tint-green: #dfe6c6;
+  --tint-rose: #f0d6df;
+  --tint-yolk: #efdcb8;
+
+  /* Напівпрозорі відтінки: число — непрозорість у відсотках */
+  --ink-5: #1f24140d;
+  --ink-8: #1f241414;
+  --ink-10: #1f24141a;
+  --ink-12: #1f24141f;
+  --ink-15: #1f241426;
+  --ink-20: #1f241433;
+  --ink-25: #1f241440;
+  --ink-40: #1f241466;
+  --ink-65: #1f2414a6;
+  --paper-15: #f3eee226;
+  --paper-40: #f3eee266;
+  --paper-60: #f3eee299;
+  --paper-70: #f3eee2b3;
+  --paper-75: #f3eee2bf;
+  --paper-80: #f3eee2cc;
+  --paper-85: #f3eee2d9;
+  --paper-91: #f3eee2e8;
+  --forest-40: #28331a66;
+  --forest-50: #28331a80;
+  --olive-20: #556b2f33;
+  --olive-60: #556b2f99;
+  --white-12: #ffffff1f;
+  --white-60: #ffffff99;
+  --black-20: #00000033;
+  --black-40: #00000066;
+  --black-53: #00000088;
+
+  /* Шрифти */
+  --serif: 'Fraunces', Georgia, serif;
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+  --mono: 'DM Mono', ui-monospace, monospace;
+
+  /* Розміри та анімація */
+  --pad: clamp(20px, 5vw, 72px);
+  --radius: 22px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  color-scheme: light;
+}

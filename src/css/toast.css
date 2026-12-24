@@ -1,0 +1,18 @@
+.toast {
+  position: fixed;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 170;
+  padding: 12px 20px;
+  border-radius: 99px;
+  font-size: 14px;
+  color: var(--paper);
+  background: var(--ink);
+  transform: translate(-50%, 140%);
+  transition: transform 0.45s var(--ease);
+  pointer-events: none;
+}
+
+.toast.is-visible {
+  transform: translate(-50%, 0);
+}

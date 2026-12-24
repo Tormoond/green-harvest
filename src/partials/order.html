@@ -1,0 +1,128 @@
+<section class="section order-section" id="order" aria-labelledby="order-title">
+  <div class="container">
+    <p class="kicker order-kicker reveal">04 — Order</p>
+    <h2 class="order-title reveal" id="order-title">
+      The Fresh Harvest box <em>has you covered</em>
+    </h2>
+    <p class="lead order-lead reveal">
+      Packed with delicious, nutritious vegetables — perfect for eating
+      healthier and supporting local farmers. Order today and enjoy the best
+      that nature has to offer.
+    </p>
+
+    <div class="order-wrapper">
+      <aside class="order-side reveal">
+        <div class="order-frame">
+          <img
+            class="order-image"
+            src="./img/order/order-smoothie@1x.webp"
+            alt="Woman squeezing lemon into a blender bottle of fresh produce"
+            width="428"
+            height="352"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div>
+          <p class="order-social-title">Follow the harvest</p>
+          <div class="order-social">
+            <a class="order-social-link" href="#" rel="noopener">Instagram</a>
+            <a class="order-social-link" href="#" rel="noopener">Facebook</a>
+            <a class="order-social-link" href="#" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </aside>
+
+      <form class="order-form js-order-form reveal" style="--d: 1" novalidate>
+        <h3 class="order-form-title">Ordering is <em>quick and easy.</em></h3>
+        <p class="order-form-text">
+          Fill out the form and we’ll contact you to confirm delivery.
+        </p>
+
+        <div class="order-summary js-order-summary" aria-live="polite"></div>
+
+        <div class="order-row">
+          <div class="order-field js-order-field">
+            <label class="order-label" for="order-name">Full name</label>
+            <input
+              class="order-input"
+              id="order-name"
+              name="name"
+              autocomplete="name"
+              aria-describedby="order-name-error"
+              required
+            />
+            <span
+              class="order-error js-order-error"
+              id="order-name-error"
+            ></span>
+          </div>
+          <div class="order-field js-order-field">
+            <label class="order-label" for="order-email">Email</label>
+            <input
+              class="order-input"
+              id="order-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              inputmode="email"
+              aria-describedby="order-email-error"
+              required
+            />
+            <span
+              class="order-error js-order-error"
+              id="order-email-error"
+            ></span>
+          </div>
+        </div>
+        <div class="order-field">
+          <label class="order-label" for="order-phone">
+            Phone <span class="order-label-note">(optional)</span>
+          </label>
+          <input
+            class="order-input"
+            id="order-phone"
+            name="phone"
+            type="tel"
+            autocomplete="tel"
+            inputmode="tel"
+          />
+        </div>
+        <div class="order-field">
+          <label class="order-label" for="order-comment">Comment</label>
+          <textarea
+            class="order-input order-textarea"
+            id="order-comment"
+            name="comment"
+            placeholder="Delivery time, address notes, anything else…"
+          ></textarea>
+        </div>
+
+        <button class="btn btn-plum order-submit" type="submit">
+          Send order
+          <svg class="btn-icon" aria-hidden="true">
+            <use href="./img/icons.svg#icon-arrow-right"></use>
+          </svg>
+        </button>
+
+        <div class="order-done" role="status">
+          <svg class="order-done-icon" aria-hidden="true">
+            <use href="./img/icons.svg#icon-check"></use>
+          </svg>
+          <h3 class="order-form-title">
+            Thank you, <em class="js-order-customer">friend</em>!
+          </h3>
+          <p class="order-done-text">
+            We’ve received your order and will contact you soon.
+          </p>
+          <button
+            class="btn btn-ghost order-again js-order-again"
+            type="button"
+          >
+            Start a new basket
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

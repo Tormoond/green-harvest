@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>
+      Green Harvest — Organic vegetable baskets delivered to your door
+    </title>
+    <meta
+      name="description"
+      content="Hand-picked organic vegetables from local farms, packed into fresh harvest baskets and delivered straight to your doorstep. Up to 40% off this season."
+    />
+    <meta name="theme-color" content="#28331a" />
+    <meta
+      property="og:title"
+      content="Green Harvest — Organic vegetable baskets"
+    />
+    <meta
+      property="og:description"
+      content="Hand-picked organic vegetables from local farms, delivered to your door."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./og-image.webp" />
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <link
+      rel="preload"
+      as="image"
+      href="./img/hero/hero-basket@1x.webp"
+      fetchpriority="high"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/2.0.0/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "GroceryStore",
+        "name": "Green Harvest",
+        "telephone": "+1-801-555-0142",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1678 S. Pioneer Road",
+          "addressLocality": "Salt Lake City",
+          "addressRegion": "UT",
+          "postalCode": "84104",
+          "addressCountry": "US"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <load src="partials/header.html" />
+    <load src="partials/mobile-menu.html" />
+
+    <main id="main">
+      <load src="partials/hero.html" />
+      <load src="partials/discount.html" />
+      <load src="partials/how.html" />
+      <load src="partials/products.html" />
+      <load src="partials/reviews.html" />
+      <load src="partials/order.html" />
+    </main>
+
+    <load src="partials/footer.html" />
+    <load src="partials/cart.html" />
+    <load src="partials/toast.html" />
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

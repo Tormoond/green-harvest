@@ -1,0 +1,34 @@
+<div class="cart-backdrop js-cart-backdrop"></div>
+
+<aside
+  class="cart js-cart"
+  id="cart"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="cart-title"
+  tabindex="-1"
+>
+  <div class="cart-head">
+    <h2 class="cart-title" id="cart-title">Your <em>basket</em></h2>
+    <button
+      class="cart-close js-cart-close"
+      type="button"
+      aria-label="Close basket"
+    >
+      ✕
+    </button>
+  </div>
+  <ul class="cart-list js-cart-list"></ul>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <span class="cart-total-value js-cart-total">$0</span>
+    </div>
+    <a href="#order" class="btn btn-plum cart-checkout js-cart-close">
+      Go to checkout
+      <svg class="btn-icon" aria-hidden="true">
+        <use href="./img/icons.svg#icon-arrow-right"></use>
+      </svg>
+    </a>
+  </div>
+</aside>
